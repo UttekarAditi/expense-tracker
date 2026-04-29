@@ -21,7 +21,7 @@ Developed a fully responsive expense tracking application using React.js, Contex
 
 
 ## 🌐 Live Demo
-(Coming soon - Vercel deployment)
+(https://expense-tracker-five-virid-13.vercel.app/)
 
 ##  Installation
 ```bash
