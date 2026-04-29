@@ -1,5 +1,5 @@
 # Expense Tracker App
-Developed a fully responsive Expense Tracker using React, Context API, and Tailwind CSS with authentication and analytics dashboard. Deployed on Vercel.
+Developed a fully responsive expense tracking application using React.js, Context API, and Tailwind CSS. Implemented features like add/edit/delete transactions, real-time balance calculation, analytics dashboard, and budget tracking. Integrated authentication using local storage and optimized UI for mobile and desktop devices.
 
 # Features
 - Add, edit, delete expenses
