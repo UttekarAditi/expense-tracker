@@ -1,16 +1,41 @@
-# React + Vite
+# Expense Tracker App
+Developed a fully responsive Expense Tracker using React, Context API, and Tailwind CSS with authentication and analytics dashboard. Deployed on Vercel.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Features
+- Add, edit, delete expenses
+- Real-time balance calculation
+- Analytics dashboard
+- Budget tracking
+- Mobile responsive UI
+- Authentication system
 
-Currently, two official plugins are available:
+# Tech Stack
+- React.js
+- Tailwind CSS
+- Context API
+- React Router
+- UUID
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Screenshots
+<img width="1418" height="921" alt="image" src="https://github.com/user-attachments/assets/ababcaa3-aead-4a92-97ce-03617a6ac0d7" />
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🌐 Live Demo
+(Coming soon - Vercel deployment)
 
-## Expanding the ESLint configuration
+##  Installation
+```bash
+git clone https://github.com/UttekarAditi/expense-tracker.git
+cd expense-tracker
+npm install
+npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Author - Aditi Uttekar
+
+Then run:
+```bash
+git add .
+git commit -m "Updated README"
+git push
+
+
